@@ -1,7 +1,5 @@
-say hit
-#summon arrow ~ ~10 ~ {Motion:[0.0,-20.0,0.0],Pickup:0,Life:5999}
-#summon arrow ~ ~10 ~ {Motion:[0.0,-40.0,0.0], Rotation:[0.0F,90.0F],Pickup:0,Life:5999}
-#summon arrow ~ ~10 ~ {Motion:[0.0,-10.0,0.0],damage:10.0,Pickup:0,Life:5999}
-#say arrowspread
-execute as @a at @s run function grnx_enc:strike_arrowstorm
+execute as @s at @s run summon armor_stand ~ ~10 ~ {NoGravity:1b,Invulnerable:1b, Invisible:1b, Tags:["grnx_enc_arrowstorm_turret"],Rotation:[0f,0f]} 
 
+execute as @s at @s run function grnx_enc:strike_arrowstorm
+
+kill @n[tag=grnx_enc_arrowstorm_turret]
