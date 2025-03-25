@@ -1,0 +1,40 @@
+{
+    "description": "Tension",
+    "exclusive_set": [],
+    "supported_items": [
+      "minecraft:bow",
+      "minecraft:crossbow"
+    ],
+    "weight": 1,
+    "max_level": 1,
+    "min_cost": {
+      "base": 0,
+      "per_level_above_first": 1
+    },
+    "max_cost": {
+      "base": 0,
+      "per_level_above_first": 0
+    },
+    "anvil_cost": 0,
+    "slots": [
+      "mainhand",
+      "offhand",
+      "hand"
+    ],
+	"effects": {
+		"minecraft:hit_block": [{
+			"effect": {
+				"type": "minecraft:run_function",
+				"function": "grnx_enc:tension"
+			}
+		}],
+        "minecraft:post_attack": [{
+			"enchanted": "attacker",
+			"affected": "victim",
+			"effect": {
+				"type": "minecraft:run_function",
+				"function": "grnx_enc:tensiontwo"
+			}
+		}]
+	}
+  }
