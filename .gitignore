@@ -1,1 +1,13 @@
-z_datapacks/**
+#ignore every folder
+**
+
+#except explicitly unignored subfolders?
+#!*/
+
+#and except these directories
+!PyUtils
+!grnxMiscPack
+
+#and except their respective subdirectories
+!PyUtils/**
+!grnxMiscPack/**
