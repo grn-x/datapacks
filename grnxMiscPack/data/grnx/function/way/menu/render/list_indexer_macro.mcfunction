@@ -1,0 +1,1 @@
+$function grnx:way/menu/render/list_skeleton_macro with storage grnx:storage way.data[$(iterator)]

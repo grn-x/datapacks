@@ -1,0 +1,22 @@
+{
+    "display": {
+        "title": "grnx",
+        "description": "miscellaneous additions, like raycasting, tree felling or replanting enchantments and waystones",
+            "icon": {
+                "id": "minecraft:player_head",
+                "components": {
+                    "minecraft:profile": {
+                        "name": "grn_x"
+                    }
+                }
+            },
+        "show_toast": false,
+        "announce_to_chat": false
+    },
+    "parent": "global:root",
+    "criteria": {
+        "trigger": {
+            "trigger": "minecraft:tick"
+        }
+    }
+}

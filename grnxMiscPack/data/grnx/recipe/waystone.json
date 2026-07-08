@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "show_notification": true,
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aca",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:ender_pearl",
+    "b": "minecraft:lodestone",
+    "c": "minecraft:beacon"
+  },
+  "result": {
+    "id": "minecraft:shulker_spawn_egg",
+    "components": {
+      "minecraft:max_stack_size": 64,
+      "minecraft:item_model": "grnx:waystone",
+      "minecraft:item_name": {
+        "text": "Waystone",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "text": "Place to setup; Hitbox 2x1",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:custom_data": {
+        "grnx.waystone.block": true
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:entity_data": {
+        "id": "minecraft:interaction",
+        "Tags": [
+          "grnx.waystone.block",
+          "grnx.waystone.block.interact",
+          "grnx.waystone.block.interact.initialize"
+        ],
+        "data": {
+          "interaction":{
+            "player":{
+              "backup":{}
+            }
+          }
+        },
+        "width": 1.2,
+        "height": 2.2,
+        "response": true,
+        "NoGravity": true,
+        "Invulnerable": true
+      }
+    },
+    "count": 1
+  }
+}

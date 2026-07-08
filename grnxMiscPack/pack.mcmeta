@@ -1,0 +1,31 @@
+{
+  "__comment": "Comment goes here",
+  "__link": "https://github.com/grn-x",
+  "pack": {
+    "description": {
+      "text": "grnx Datapack",
+      "color": "gold",
+      "bold": true,
+      "extra": [
+        {
+          "text": "\nMiscellaneous features (originally made for our server) including Waystones and 5 enchantments:",
+          "color": "gold",
+          "bold": false
+        },
+        {
+          "text": "\n- Interception (spear): disables elytras with long range attacks\n- Resilience (leggings): reduces Interception\n- Replant (hoe): replants crops;higher levels improve growth stage\n- Timber (axe): fells trees, compatible with replant for restoring saplings\n- Gathering (hoe, axe, sword): collects drops from sword kills, replant or timber instantly",
+          "color": "gray",
+          "bold": false
+        },
+        {
+          "text": "\nRequires Resource Pack for Waystone Textures",
+          "color": "white",
+          "bold": false
+        }
+      ]
+    },
+    "pack_format": 94,
+    "min_format": 88,
+    "max_format": 95
+  }
+}

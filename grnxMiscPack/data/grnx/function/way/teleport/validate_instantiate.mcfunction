@@ -1,0 +1,1 @@
+function grnx:way/teleport/validate_macro with storage grnx:storage way.teleport

@@ -1,0 +1,1 @@
+execute as @s at @s run function grnx:ench/flak/raycast/start

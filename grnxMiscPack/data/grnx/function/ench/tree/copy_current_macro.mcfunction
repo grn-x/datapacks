@@ -1,0 +1,2 @@
+# called by validate_dispatch after the recursive function retrieved the type and we can advance
+$data modify storage grnx:storage ench.tree.current set from storage grnx:storage ench.tree.main[$(t_selected_id)]

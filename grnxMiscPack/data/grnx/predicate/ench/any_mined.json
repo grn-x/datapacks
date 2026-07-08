@@ -1,0 +1,28 @@
+{
+  "condition": "minecraft:any_of",
+  "terms": [
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.oak":      { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.birch":    { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.spruce":   { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.jungle":   { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.pale_oak": { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.dark_oak": { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.mangrove": { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.cherry":   { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.acacia":   { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.warped":   { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.crimson":  { "min": 1 } } },
+
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.repl.mined.wheat":       { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.repl.mined.carrots":     { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.repl.mined.potatoes":    { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.repl.mined.beetroots":   { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.repl.mined.nether_wart": { "min": 1 } } },
+
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.repl.mined.pitcher_crop": { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.repl.mined.torchflower_crop": { "min": 1 } } },
+
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.repl.mined.pitcher_plant": { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.repl.mined.torchflower": { "min": 1 } } }
+  ]
+}

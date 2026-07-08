@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:lava",
+    "#minecraft:fire",
+    "minecraft:wither_rose",
+    "minecraft:sweet_berry_bush",
+    "minecraft:cactus",
+    "minecraft:cobweb",
+    "minecraft:powder_snow"
+  ]
+}

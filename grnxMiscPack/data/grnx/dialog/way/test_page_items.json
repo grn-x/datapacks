@@ -1,0 +1,126 @@
+{
+  "type": "minecraft:notice",
+  "title": "Waystone Page 1/3",
+  "can_close_with_escape": true,
+  "pause": false,
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:lapis_block"
+      },
+      "show_tooltip": true,
+      "width": 16,
+      "height": 16,
+      "description": {
+        "text": "  Spawn Base  (-120, 64, 340)",
+        "type": "text",
+        "color": "#00ffcc",
+        "click_event": {
+          "action": "run_command",
+          "command": "trigger grnx.way.kb.trigger set 250"
+        },
+        "hover_event": {
+          "action": "show_text",
+          "value": {
+            "text": "Click me to teleport"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:oak_log"
+      },
+      "show_tooltip": true,
+      "width": 16,
+      "height": 16,
+      "description": {
+        "text": "  Pine Mine  (340, 32, -88)",
+        "color": "#00ffcc",
+        "click_event": {
+          "action": "run_command",
+          "command": "trigger grnx.way.kb.trigger set 251"
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:stone"
+      },
+      "show_tooltip": true,
+      "width": 16,
+      "height": 16,
+      "description": {
+        "text": "  Deep Quarry  (0, -54, 200)",
+        "color": "#00ffcc",
+        "click_event": {
+          "action": "run_command",
+          "command": "trigger grnx.way.kb.trigger set 252"
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:sand"
+      },
+      "show_tooltip": true,
+      "width": 16,
+      "height": 16,
+      "description": {
+        "text": "  Desert Tower  (800, 72, 120)",
+        "color": "#00ffcc",
+        "click_event": {
+          "action": "run_command",
+          "command": "trigger grnx.way.kb.trigger set 253"
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:snow_block"
+      },
+      "show_tooltip": true,
+      "width": 16,
+      "height": 16,
+      "description": {
+        "text": "  Ice Outpost  (-600, 68, -300)",
+        "color": "#00ffcc",
+        "click_event": {
+          "action": "run_command",
+          "command": "trigger grnx.way.kb.trigger set 254"
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:nether_brick"
+      },
+      "show_tooltip": true,
+      "width": 16,
+      "height": 16,
+      "description": {
+        "text": "  Nether Hub  (0, 64, 0)",
+        "color": "#00ffcc",
+        "click_event": {
+          "action": "run_command",
+          "command": "trigger grnx.way.kb.trigger set 255"
+        }
+      }
+    }
+  ],
+    "action": {
+    "label": {
+      "text": "Exit"
+    },
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger grnx.way.kb.trigger set 220"
+    }
+  }
+}

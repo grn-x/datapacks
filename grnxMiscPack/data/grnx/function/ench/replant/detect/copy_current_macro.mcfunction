@@ -1,0 +1,2 @@
+# called by ~validate_dispatch~ *detect_crop_type* after the recursive function retrieved the type and we can advance
+$data modify storage grnx:storage ench.repl.current set from storage grnx:storage ench.repl.main[$(c_selected_id)]

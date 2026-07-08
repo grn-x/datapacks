@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:confirmation",
+  "title": "Setup Waystone",
+  "external_title": "External Setup Waystone",
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "key": "grnx_way_dialog_setup_name",
+      "label": "Name your Waystone for future references",
+      "label_visible": true
+    }
+  ],
+  "can_close_with_escape": false,
+  "yes": {
+    "label": "Confirm",
+    "tooltip": "This action places the waystone and links its position to the others",
+    "action": {
+      "type": "minecraft:dynamic/run_command",
+      "template": "say $(grnx_way_dialog_setup_name)"
+    }
+  },
+  "no": {
+    "label": "Cancel",
+    "tooltip": "This option aborts placing the waystone and drops the item",
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "execute as @p run return run function grnx:way/destroy"
+    }
+  }
+}

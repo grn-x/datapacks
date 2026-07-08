@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:magma_block",
+    "minecraft:cactus",
+    "#minecraft:fire",
+    "minecraft:lava",
+    "minecraft:powder_snow",
+    "minecraft:wither_rose",
+    "minecraft:sweet_berry_bush",
+    "minecraft:pointed_dripstone",
+    "minecraft:bamboo_sapling",
+    "#grnx:no_collision"
+  ]
+}

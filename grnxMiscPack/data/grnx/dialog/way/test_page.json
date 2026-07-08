@@ -1,0 +1,98 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Waystone Page X/X",
+  "can_close_with_escape": true,
+  "pause": false,
+  "exit_action": {
+    "label": {
+      "text": "Go Back"
+    },
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger grnx.way.kb.trigger set 220"
+    }
+  },
+  "columns": 1,
+  "actions": [
+    {
+      "label": {
+        "text": "Item X",
+        "color": "#ffffff"
+    },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger grnx.way.kb.trigger set 250"
+      }
+    },
+    {
+      "label": {
+        "text": "Item X",
+        "color": "#ffffff"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger grnx.way.kb.trigger set 251"
+      }
+    },
+    {
+      "label": {
+        "text": "Item X",
+        "color": "#ffffff"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger grnx.way.kb.trigger set 252"
+      }
+    },
+    {
+      "label": {
+        "text": "Item X",
+        "color": "#ffffff"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger grnx.way.kb.trigger set 253"
+      }
+    },
+    {
+      "label": {
+        "text": "Item X",
+        "color": "#ffffff"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger grnx.way.kb.trigger set 254"
+      }
+    },
+    {
+      "label": {
+        "text": "Item X",
+        "color": "#ffffff"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger grnx.way.kb.trigger set 255"
+      }
+    },
+    {
+      "label": {
+        "text": "<- Previous Page",
+        "color": "#ffffff"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger grnx.way.kb.trigger set 225"
+      }
+    },
+    {
+      "label": {
+        "text": "Next Page ->",
+        "color": "#ffffff"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger grnx.way.kb.trigger set 230"
+      }
+    }
+  ]
+}

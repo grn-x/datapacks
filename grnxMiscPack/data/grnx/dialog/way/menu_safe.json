@@ -1,0 +1,108 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Waystone Menu DEBUG",
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Youve landed on the debug page; either by sneak-clicking or because this waystone configuration contains corrupted data and the actual dialog couldnt load \n This interface is functionally indifferent but if opening this was unintentional, the underlying cause needs to urgently be examined and fixed \n Most probably the block this waystone was placed on has no corresponding item form. Please replace the block below and click the reload button, or destroy ond re-setup the whole waystone",
+        "type": "text"
+      }
+    }
+  ],
+  "can_close_with_escape": true,
+  "pause": false,
+  "exit_action": {
+    "label": {
+      "text": "Exit"
+    },
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger grnx.way.kb.trigger set 200"
+    }
+  },
+  "columns": 1,
+  "actions": [
+    {
+      "label": {
+        "text": "Teleport to Waystones",
+        "color": "#00ff80",
+        "bold": true
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger grnx.way.kb.trigger set 215"
+      }
+    },
+    {
+      "label": {
+        "text": "Reload Icon",
+        "color": "#ffff80"
+      },
+      "tooltip": {
+        "text": "Every waypoints' icon is determined by the block it's placed on. If that block changed since initial setup you can have that representation be updated here"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger grnx.way.kb.trigger set 204"
+      }
+    },
+    {
+      "label": {
+        "text": "Configure this Waystone",
+        "color": "#ffff80"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger grnx.way.kb.trigger set 205"
+      }
+    },
+    {
+      "label": {
+        "text": "Remove this Waystone",
+        "color": "#ff0000"
+      },
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": {
+          "type": "minecraft:confirmation",
+          "pause": false,
+          "title": {
+            "text": "Delete this Waystone?",
+            "type": "text"
+          },
+          "body": {
+            "type": "minecraft:plain_message",
+            "contents": {
+              "text": "Do you really want to destroy this Waystone and remove its location from the list of destinations?",
+              "color": "#ff0000",
+              "bold": true
+            }
+          },
+          "yes": {
+            "label": {
+              "text": "Yes, Delete!",
+              "color": "#ff0000",
+              "bold": true
+            },
+            "action": {
+              "type": "minecraft:run_command",
+              "command": "trigger grnx.way.kb.trigger set 210"
+            }
+          },
+          "no": {
+            "label": {
+              "text": "No Cancel",
+              "color": "#80ff80",
+              "bold": true
+            },
+            "action": {
+              "type": "minecraft:show_dialog",
+              "dialog": "grnx:way/menu"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "gathering": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:reference",
+            "name": "grnx:ench/hand_gathering_ench"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "grnx:ench/gathering/advancement_triggered"
+  }
+}

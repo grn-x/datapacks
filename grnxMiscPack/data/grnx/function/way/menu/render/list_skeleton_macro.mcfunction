@@ -1,0 +1,16 @@
+#this method is to be called with a single element of way.data / being the same as way.exchange
+#$data modify storage grnx:storage way.listbuilder.element set value "{type:\"minecraft:item\",item:{id:\"$(w_block)\"},show_tooltip:1b,width:16,height:16,description:{text:\"  $(w_name)($(w_px), $(w_py), $(w_pz))\",type:\"text\",color:\"#00ffcc\",click_event:{action:\"run_command\",command:\"trigger grnx.way.kb.trigger set $(w_iter)\"},hover_event:{action:\"show_text\",value:{text:\"Click Text to teleport\"}}}},"
+
+#$data modify storage grnx:storage way.listbuilder.element set value "{type:\"minecraft:item\",item:{id:\"$(w_block)\"},show_tooltip:1b,width:16,height:16,description:{text:\"$(w_name)($(w_px), $(w_py), $(w_pz))\",type:\"text\",color:\"#00ffcc\",click_event:{action:\"run_command\",command:\"trigger grnx.way.kb.trigger set $(w_iter)\"},hover_event:{action:\"show_text\",value:{text:\"Click Text to teleport\"}}}},"
+
+#body: {type:"minecraft:item",item:{id:"minecraft:lapis_block"},show_tooltip:1b,width:16,height:16,description:{text:"  Name(-xx, yy, zz)",type:"text",color:"#00ffcc",click_event:{action:"run_command",command:"trigger grnx.way.kb.trigger set 250"},hover_event:{action:"show_text",value:{text:"Click Text to teleport"}}}}
+
+#body macroed: {type:"minecraft:item",item:{id:"$(w_block)"},show_tooltip:1b,width:16,height:16,description:{text:"$(w_name) ($(w_px), $(w_py), $(w_pz))",type:"text",color:"#00ffcc",click_event:{action:"run_command",command:"trigger grnx.way.kb.trigger set $(w_iter)"},hover_event:{action:"show_text",value:{text:"Click Text to teleport"}}}}
+
+#$data modify storage grnx:storage way.listbuilder.body append value {type:"minecraft:item",item:{id:"$(w_block)"},show_tooltip:1b,width:16,height:16,description:{text:"$(w_dimension) $(w_name) ($(w_px), $(w_py), $(w_pz))",type:"text",color:"#00ffcc",click_event:{action:"run_command",command:"trigger grnx.way.kb.trigger set $(w_trigger)"},hover_event:{action:"show_text",value:{text:"Click Text to teleport"}}}}
+
+
+$data modify storage grnx:storage way.listbuilder.body append value {type:"minecraft:item",item:{id:"$(w_block)"},show_tooltip:1b,width:16,height:16,description:{text:"$(w_dimension)",color:"gray",click_event:{action:"run_command",command:"trigger grnx.way.kb.trigger set $(w_trigger)"},hover_event:{action:"show_text",value:{text:"Click Text to teleport"}},extra:[{text:"\n"},{text:"$(w_name)",color:"dark_red"},{text:" ($(w_px), $(w_py), $(w_pz))",color:"gold"}]}}
+
+#fucked up the color coding, looking at this, what exactly did i try to achieve?
+#$data modify storage grnx:storage way.listbuilder.body append value {type:"minecraft:item",item:{id:"$(w_block)"},show_tooltip:1b,width:16,height:16,description:{text:"$(w_dimension)",color:"green",click_event:{action:"run_command",command:"trigger grnx.way.kb.trigger set $(w_trigger)"},hover_event:{action:"show_text",value:{text:"Click Text to teleport"}},extra:[{text:"\n"},{text:"$(w_name)",color:"dark_red"},{text:" ("},{text:"$(w_px)",color:"gray"},{text:", "},{text:"$(w_py)",color:"gray"},{text:", "},{text:"$(w_pz)",color:"gray"},{text:")",color:"gray"}]}}

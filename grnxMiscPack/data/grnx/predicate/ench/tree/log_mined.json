@@ -1,0 +1,16 @@
+{
+  "condition": "minecraft:any_of",
+  "terms": [
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.oak":      { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.birch":    { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.spruce":   { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.jungle":   { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.pale_oak": { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.dark_oak": { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.mangrove": { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.cherry":   { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.acacia":   { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.warped":   { "min": 1 } } },
+    { "condition": "minecraft:entity_scores", "entity": "this", "scores": { "grnx.ench.tree.mined.crimson":  { "min": 1 } } }
+  ]
+}

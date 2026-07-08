@@ -1,0 +1,18 @@
+{
+  "description": "Resilience",
+  "supported_items": "#minecraft:enchantable/leg_armor",
+  "slots": [
+    "legs"
+  ],
+  "weight": 1,
+  "max_level": 5,
+  "min_cost": {
+    "base": 8,
+    "per_level_above_first": 8
+  },
+  "max_cost": {
+    "base": 43,
+    "per_level_above_first": 8
+  },
+  "anvil_cost": 3
+}

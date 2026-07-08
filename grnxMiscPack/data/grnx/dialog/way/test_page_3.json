@@ -1,0 +1,18 @@
+{
+    "title": "test",
+  "type": "minecraft:multi_action",
+  "actions": [
+    {
+      "label": [
+        {
+          "block": "minecraft:grass_block",
+          "nbt": ""
+        },
+        "key"
+      ],
+      "tooltip": {
+        "text": "asdad"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+#disabled since axe used is for right click not for mined D:
+{
+  "criteria": {
+    "axe_used": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "item": {
+          "tag": "minecraft:axes"
+        }
+      }
+    }
+  },
+
+  "rewards": {
+    "function": "grnx:ench/tree/axe_used"
+  }
+}
